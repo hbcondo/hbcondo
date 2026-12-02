@@ -5,8 +5,15 @@
     <link>https://www.amarkota.com/journal/</link>
     <description>A collection of articles and resources saved by Amar Kota.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 22 Nov 2026 00:07:59 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:51:47 GMT</lastBuildDate>
     <atom:link href="https://www.amarkota.com/feed" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hetzner Inference API</title>
+      <link>https://www.hetzner.com/ai/inference-api/</link>
+      <guid isPermaLink="true">https://www.hetzner.com/ai/inference-api/</guid>
+      <pubDate>Tue, 01 Dec 2026 08:51:47 GMT</pubDate>
+      <category>AI</category>
+    </item>
     <item>
       <title>Sandwich Simulator</title>
       <link>https://stulle.app/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://github.com/eigenpal/docx-editor</guid>
       <pubDate>Thu, 21 May 2026 20:23:37 GMT</pubDate>
       <category>Software Development</category>
-    </item>
-    <item>
-      <title>My two-part desk setup (2025)</title>
-      <link>https://arslan.io/2025/11/18/my-two-part-desk-setup/</link>
-      <guid isPermaLink="true">https://arslan.io/2025/11/18/my-two-part-desk-setup/</guid>
-      <pubDate>Wed, 20 May 2026 21:21:14 GMT</pubDate>
-      <category>Workspace</category>
     </item>
   </channel>
 </rss>
