@@ -5,8 +5,15 @@
     <link>https://www.amarkota.com/journal/</link>
     <description>A collection of articles and resources saved by Amar Kota.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 20:24:57 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:11:28 GMT</lastBuildDate>
     <atom:link href="https://www.amarkota.com/feed" rel="self" type="application/rss+xml" />
+    <item>
+      <title>How to Make Comfortable Mug Handles</title>
+      <link>https://www.oldforgecreations.co.uk/blog/mug-handles</link>
+      <guid isPermaLink="true">https://www.oldforgecreations.co.uk/blog/mug-handles</guid>
+      <pubDate>Fri, 11 Dec 2026 15:11:28 GMT</pubDate>
+      <category>Design</category>
+    </item>
     <item>
       <title>Visualizing code helps a lot</title>
       <link>https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://github.com/kouhxp/textsnap</guid>
       <pubDate>Sun, 31 May 2026 08:32:26 GMT</pubDate>
       <category>AI</category>
-    </item>
-    <item>
-      <title>I analysed 20 years of my chats</title>
-      <link>https://drobinin.com/posts/am-i-a-bad-friend/</link>
-      <guid isPermaLink="true">https://drobinin.com/posts/am-i-a-bad-friend/</guid>
-      <pubDate>Wed, 27 May 2026 23:31:13 GMT</pubDate>
-      <category>Data</category>
     </item>
   </channel>
 </rss>
