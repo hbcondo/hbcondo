@@ -5,8 +5,22 @@
     <link>https://www.amarkota.com/journal/</link>
     <description>A collection of articles and resources saved by Amar Kota.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 15:11:28 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:22:44 GMT</lastBuildDate>
     <atom:link href="https://www.amarkota.com/feed" rel="self" type="application/rss+xml" />
+    <item>
+      <title>We are entering the software singularity</title>
+      <link>https://borischerny.com/ai/2026/12/21/software-singularity.html</link>
+      <guid isPermaLink="true">https://borischerny.com/ai/2026/12/21/software-singularity.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:22:44 GMT</pubDate>
+      <category>Software Development</category>
+    </item>
+    <item>
+      <title>Luxir: Open-source, Full-text, vector and faceted search with analytics engine</title>
+      <link>https://luxir.org/</link>
+      <guid isPermaLink="true">https://luxir.org/</guid>
+      <pubDate>Sun, 20 Dec 2026 17:54:24 GMT</pubDate>
+      <category>Databases</category>
+    </item>
     <item>
       <title>How to Make Comfortable Mug Handles</title>
       <link>https://www.oldforgecreations.co.uk/blog/mug-handles</link>
@@ -202,20 +216,6 @@
       <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/quadrf-can-spot-drones-and-see-wifi-through-my-wall/</guid>
       <pubDate>Fri, 10 Jul 2026 15:59:53 GMT</pubDate>
       <category>Networking</category>
-    </item>
-    <item>
-      <title>MicroVMs: Run isolated sandboxes with full lifecycle control</title>
-      <link>https://aws.amazon.com/blogs/aws/run-isolated-sandboxes-with-full-lifecycle-control-aws-lambda-introduces-microvms/</link>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/aws/run-isolated-sandboxes-with-full-lifecycle-control-aws-lambda-introduces-microvms/</guid>
-      <pubDate>Tue, 23 Jun 2026 09:39:35 GMT</pubDate>
-      <category>Infrastructure</category>
-    </item>
-    <item>
-      <title>Show HN: CPU-only fast OCR for screenshots, images, PDFs, webpages</title>
-      <link>https://github.com/kouhxp/textsnap</link>
-      <guid isPermaLink="true">https://github.com/kouhxp/textsnap</guid>
-      <pubDate>Sun, 31 May 2026 08:32:26 GMT</pubDate>
-      <category>AI</category>
     </item>
   </channel>
 </rss>
